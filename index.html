@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Being Focus | Fullstack Developer MVP</title>
+    <style>
+        :root {
+            --midnight: #050505;
+            --noir-red: #d32f2f; /* Strategic Red */
+            --stark-white: #ffffff;
+            --grain-opacity: 0.03;
+        }
+
+        body {
+            background: var(--midnight);
+            color: var(--stark-white);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* FILM GRAIN TEXTURE */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: var(--grain-opacity);
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+        /* STRATEGIC HERO */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+
+        .sun-background {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: var(--noir-red);
+            filter: blur(80px);
+            opacity: 0.2;
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        h1 { font-size: 6rem; font-weight: 900; text-transform: uppercase; margin: 0; }
+        h1 span { color: var(--noir-red); }
+
+        /* THE STATS GRID - "THE ATTENTION CRISIS" */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: -50px;
+        }
+
+        .stat-box {
+            background: #0a0a0a;
+            border: 1px solid #222;
+            padding: 3rem;
+            transition: border 0.3s ease;
+        }
+
+        .stat-box:hover { border-color: var(--noir-red); }
+
+        .big-number { 
+            font-size: 4rem; 
+            font-weight: 900; 
+            color: var(--noir-red); 
+            display: block;
+        }
+
+        /* ROADMAP COMPONENT */
+        .roadmap { padding: 100px 0; }
+        .phase-card {
+            border-left: 2px solid var(--noir-red);
+            padding-left: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .btn-primary {
+            background: var(--noir-red);
+            color: white;
+            padding: 1rem 2.5rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="sun-background"></div>
+        <h1>Being <span>Focus</span></h1>
+        <p>A revolutionary app to regain control of your human attention.</p>
+        <button class="btn-primary">Phase 1: Join the Movement</button>
+    </section>
+
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="big-number">8s</span>
+                <p>Average attention span.</p>
+            </div>
+            <div class="stat-box">
+                <span class="big-number">150+</span>
+                <p>Daily smartphone checks.</p>
+            </div>
+            <div class="stat-box">
+                <span class="big-number">123%</span>
+                <p>Surge in ADHD diagnoses[cite: 25].</p>
+            </div>
+        </div>
+
+        <section class="roadmap">
+            <h2 style="text-transform: uppercase;">Strategic Roadmap [cite: 149]</h2>
+            <div class="phase-card">
+                <h3>Phase 1: Digital Foundation [cite: 152]</h3>
+                <p>Launch the focus-tracking core and build the initial user community[cite: 152].</p>
+            </div>
+            <div class="phase-card">
+                <h3>Phase 2: Community Growth [cite: 153]</h3>
+                <p>Expand mindfulness courses and peer support networks[cite: 153].</p>
+            </div>
+            <div class="phase-card">
+                <h3>Phase 3: Physical Spaces [cite: 154]</h3>
+                <p>Open focus-optimised co-working spaces and mindful cafés[cite: 154].</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
